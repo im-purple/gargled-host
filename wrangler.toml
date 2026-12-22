@@ -1,7 +1,7 @@
 name = "impurplecom"
 main = "index.ts"
 compatibility_date = "2026-06-26"
-account_id = "357f643b9930eda27adf70a6e3afd468"
+account_id = "2f5c2cf3f643dced6ff96e1bd04c0bb0"
 
 routes = [
   { pattern = "logiscripts.com/*", zone_name = "logiscripts.com" },
